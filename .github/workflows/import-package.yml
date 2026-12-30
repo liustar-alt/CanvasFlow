@@ -1,0 +1,25 @@
+name: Import package
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack and commit
+        run: |
+          set -e
+          mkdir -p /tmp/pkg
+          unzip -o CanvasFlow-open-source.zip -d /tmp/pkg
+          count=$(find /tmp/pkg -mindepth 1 -maxdepth 1 | wc -l)
+          first=$(find /tmp/pkg -mindepth 1 -maxdepth 1 | head -n 1)
+          if [ "$count" -eq 1 ] && [ -d "$first" ]; then src="$first"; else src=/tmp/pkg; fi
+          rsync -a --exclude='.git/' "$src"/ ./
+          rm -f CanvasFlow-open-source.zip .github/workflows/import-package.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Import CanvasFlow open source package"
+          git push
