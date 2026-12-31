@@ -34,16 +34,16 @@ The app ships with **no models and no keys**. Register on a free platform, creat
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/canvas.png" width="220" alt="节点画布"><br><b>节点画布</b><br>Node canvas</td>
-    <td align="center"><img src="docs/screenshots/ai-assistant.png" width="220" alt="画布 AI 助手"><br><b>画布 AI 助手</b><br>Canvas AI assistant</td>
-    <td align="center"><img src="docs/screenshots/drag-create.png" width="220" alt="拉线建节点"><br><b>拉线松手建节点</b><br>Drag a wire to create</td>
-    <td align="center"><img src="docs/screenshots/white-canvas.png" width="220" alt="白色画布"><br><b>黑 / 白背景</b><br>Black / white theme</td>
+    <td align="center"><img src="canvas.png" width="220" alt="节点画布"><br><b>节点画布</b><br>Node canvas</td>
+    <td align="center"><img src="ai-assistant.png" width="220" alt="画布 AI 助手"><br><b>画布 AI 助手</b><br>Canvas AI assistant</td>
+    <td align="center"><img src="drag-create.png" width="220" alt="拉线建节点"><br><b>拉线松手建节点</b><br>Drag a wire to create</td>
+    <td align="center"><img src="white-canvas.png" width="220" alt="白色画布"><br><b>黑 / 白背景</b><br>Black / white theme</td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/guide-downloads.png" width="220" alt="使用说明下载代码"><br><b>使用说明 · 下载模型代码</b><br>Guide & adapter downloads</td>
-    <td align="center"><img src="docs/screenshots/add-model.png" width="220" alt="添加模型"><br><b>导入 TS 添加模型</b><br>Import TS adapters</td>
-    <td align="center"><img src="docs/screenshots/settings.png" width="220" alt="模型设置"><br><b>模型设置</b><br>Model settings</td>
-    <td align="center"><img src="docs/screenshots/temp-mail.png" width="220" alt="临时邮箱"><br><b>临时邮箱</b><br>Temp mail</td>
+    <td align="center"><img src="guide-downloads.png" width="220" alt="使用说明下载代码"><br><b>使用说明 · 下载模型代码</b><br>Guide & adapter downloads</td>
+    <td align="center"><img src="add-model.png" width="220" alt="添加模型"><br><b>导入 TS 添加模型</b><br>Import TS adapters</td>
+    
+    <td align="center"><img src="temp-mail.png" width="220" alt="临时邮箱"><br><b>临时邮箱</b><br>Temp mail</td>
   </tr>
 </table>
 
