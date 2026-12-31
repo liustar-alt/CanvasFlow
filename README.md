@@ -24,13 +24,16 @@
 
 <table>
 <tr>
-<td align="center"><img src="canvas.png" width="200" alt="节点画布"><br><b>节点画布</b></td>
-<td align="center"><img src="ai-assistant.png" width="200" alt="AI 助手"><br><b>画布 AI 助手</b></td>
-<td align="center"><img src="drag-create.png" width="200" alt="拉线建节点"><br><b>拉线建节点</b></td>
-<td align="center"><img src="white-canvas.png" width="200" alt="黑白背景"><br><b>黑 / 白背景</b></td>
+<td align="center"><img src="canvas-home.png" width="200" alt="画布界面"><br><b>画布界面</b></td>
+<td align="center"><img src="canvas.png" width="200" alt="画布里面"><br><b>画布里面</b></td>
+<td align="center"><img src="ai-assistant.png" width="200" alt="AI助手窗口"><br><b>AI 助手窗口</b></td>
 </tr>
 <tr>
+<td align="center"><img src="drag-create.png" width="200" alt="拉线建节点"><br><b>拉线建节点</b></td>
+<td align="center"><img src="white-canvas.png" width="200" alt="黑白背景"><br><b>黑 / 白背景</b></td>
 <td align="center"><img src="guide-downloads.png" width="200" alt="使用说明"><br><b>使用说明</b></td>
+</tr>
+<tr>
 <td align="center"><img src="add-model.png" width="200" alt="添加模型"><br><b>导入模型代码</b></td>
 <td align="center"><img src="settings.png" width="200" alt="模型设置"><br><b>模型设置</b></td>
 <td align="center"><img src="temp-mail.png" width="200" alt="临时邮箱"><br><b>临时邮箱</b></td>
