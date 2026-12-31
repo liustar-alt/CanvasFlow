@@ -6,7 +6,7 @@
 **Node-based AI image & video canvas for Android**
 
 [![Android](https://img.shields.io/badge/platform-Android%20only-brightgreen)](#下载)
-[![Version](https://img.shields.io/badge/version-2.1.7-blue)](#下载)
+[![Version](https://img.shields.io/badge/version-2.4.9-blue)](#下载)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
 
 免费开源 · 模型自己配 · 密钥只存手机本地
@@ -38,14 +38,18 @@
 <td align="center"><img src="settings.png" width="200" alt="模型设置"><br><b>模型设置</b></td>
 <td align="center"><img src="temp-mail.png" width="200" alt="临时邮箱"><br><b>临时邮箱</b></td>
 </tr>
+<tr>
+<td align="center"><img src="image-editor.png" width="200" alt="图片编辑"><br><b>图片编辑</b></td>
+</tr>
 </table>
 
 ## 功能
 
-- **节点画布**：文本 / 图片 / 视频 / 脚本节点，拉线到空白处松手建节点，`@` 引用参考图
+- **节点画布**：文本 / 图片 / 视频 / 脚本 / 视频合并节点，拉线到空白处松手建节点，`@` 引用参考图；多个视频连到合并节点调顺序一键拼接（同规格直拼不重编码）；每个节点左上角有名字（图片1、视频1…）可重命名，AI 助手建节点自动找空位不重叠，还能按名字删节点（二次确认）和整理某一类节点
+- **下载到相册**：图片/视频直接存进相册 Pictures/Movies 的 CanvasFlow 文件夹，底部提示路径
 - **模型自己配**：文本填地址+密钥；图片/视频导入 TS 代码，只填自己的密钥
 - **内置无密钥代码**：魔搭、Agnes、硅基流动，使用说明里直接下载
-- **AI 助手**：写提示词和脚本、查节点、帮配模型，可上传参考图和文件
+- **AI 助手**：写提示词和脚本、查节点、帮配模型，可上传参考图和文件；明确说建什么节点，它自动建好连好线写好提示词，停下等你确认
 - **生成不丢**：平台生成好了自动抓回显示，失败原因保留，退出重进可恢复
 - **更新提醒**：有新版自动弹窗，一个按钮选最快线路下载，覆盖安装不丢数据
 - **附带工具**：临时邮箱、图片压缩、记账、二维码等，还有几个小游戏
