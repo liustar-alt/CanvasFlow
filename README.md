@@ -6,7 +6,7 @@
 ### A node-based AI canvas for image & video generation, on your Android phone
 
 [![Platform](https://img.shields.io/badge/platform-Android%20only-brightgreen)](#下载-download)
-[![Version](https://img.shields.io/badge/version-2.1.6-blue)](#下载-download)
+[![Version](https://img.shields.io/badge/version-2.1.7-blue)](#下载-download)
 [![License](https://img.shields.io/badge/license-MIT-orange)](LICENSE)
 [![BYOK](https://img.shields.io/badge/models-bring%20your%20own%20key-purple)](#支持的平台-supported-platforms)
 
